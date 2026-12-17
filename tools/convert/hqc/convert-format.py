@@ -22,9 +22,9 @@ import json
 BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 PARAM_SETS = [
-    ("hqc-1", "HQC-128", "PQCkemKAT_2321.rsp"),
-    ("hqc-3", "HQC-192", "PQCkemKAT_4602.rsp"),
-    ("hqc-5", "HQC-256", "PQCkemKAT_7333.rsp"),
+    ("hqc-1", "HQC-128", "PQCkemKAT_32.rsp"),
+    ("hqc-3", "HQC-192", "PQCkemKAT_32.rsp"),
+    ("hqc-5", "HQC-256", "PQCkemKAT_32.rsp"),
 ]
 
 VS_ID = 42
